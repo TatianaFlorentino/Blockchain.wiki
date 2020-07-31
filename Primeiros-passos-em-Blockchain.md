@@ -23,19 +23,19 @@ Conceitos Diferenças entre centralizado e distribuído
 ________________________________________
 **Exemplos inspirados na tecnologia Blockchain aqui no Brasil**
 
-     Agronegócio : No Brasil temos https://agrichain.com/ utilizando 
-**Saúde**: Projeto Roraima
-**Supply Chain**: Projeto Rastreabilidade Carne Blockchain
-**Política e Fiscalização**: Projeto Anti- Fraude e Corrupção
-**Policia **: https://criptonizando.com/2020/07/29/blockchain-sera-usada-pela-policia-rodoviaria-federal-no-brasil/
-**Startup** : https://growthtech.com.br/
+     Agronegócio : No Brasil temos https://agrichain.com/ 
+     Saúde : Projeto Roraima/
+     Supply Chain: Projeto Rastreabilidade Carne Blockchain/
+     Política e Fiscalização: Projeto Anti- Fraude e Corrupção/
+     Policia : https://criptonizando.com/2020/07/29/blockchain-sera-usada-pela-policia-rodoviaria-federal-no-brasil/
+     Startup : https://growthtech.com.br/
 
-Serviços Bancários
+**Serviços Bancários**
 * Transferências internacionais
 * Identidade pessoal
 * Fim DOC/TED
 * Open Banking
-* Plataforma Ripple - 2016 transferência internacional no mesmo dia.
+* Plataforma Ripple - 2016 transferência internacional no mesmo dia - Grupo Santander
 
 ________________________________________
 # Comunidade
